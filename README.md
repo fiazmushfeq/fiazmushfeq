@@ -80,6 +80,7 @@ Cross-platform personal finance app supporting macOS, iOS, Android, and web. Bac
 
 ## Education
 
+**M.S. Cybersecurity with AI Engineering** — DePaul University, Chicago, IL
 **B.S. Computer Science** — Rutgers University, New Brunswick, NJ
 
 ---
