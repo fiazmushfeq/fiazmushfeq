@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Cloud Infrastructure & DevSecOps Engineer</b><br/>
-  Dayton, NJ &nbsp;|&nbsp;
+  Chicago, IL (Relocated from Dayton, NJ) &nbsp;|&nbsp;
   <a href="https://linkedin.com/in/fiazmushfeq">LinkedIn</a> &nbsp;|&nbsp;
   <a href="https://github.com/fiazmushfeq">GitHub</a> &nbsp;|&nbsp;
   <a href="https://credly.com/users/fiaz-mushfeq">Credly</a> &nbsp;|&nbsp;
